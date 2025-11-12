@@ -1,0 +1,18 @@
+.container-home{
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.cont-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+@media (max-width: 600px) {
+  .container-home{
+    gap: 16px;
+  }
+}

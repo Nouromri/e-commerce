@@ -1,0 +1,83 @@
+<nav class="main-nav" [class.active]="menuActive">
+  <button class="menu-toggle" (click)="menuActive = !menuActive" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul class="nav-menu">
+
+    <!-- DROPDOWN 1 : PRODUITS -->
+    <li class="dropdown"
+        (mouseenter)="openDropdown('produits')"
+        (mouseleave)="closeDropdown('produits')"
+        (click)="toggleDropdown('produits')">
+      <a href="#" class="dropbtn">PRODUITS</a>
+      <ul class="dropdown-content" [class.show]="dropdownVisible['produits']">
+        <li><a href="#">PARFUMS</a></li>
+        <li><a href="#">SOINS</a></li>
+        <li><a href="#">MAQUILLAGE</a></li>
+        <li><a href="#">CHEVEUX</a></li>
+        <li><a href="#">CHEVEUX - SOIN PROFESSIONNEL</a></li>
+        <li><a href="#">HOMME</a></li>
+        <li><a href="#">ENFANT</a></li>
+        <li><a href="#">COFFRETS</a></li>
+        <li><a href="#">IDÉES CADEAUX</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#">NOUVEAUTÉS</a></li>
+    <li><a href="#" class="active">PROMOTIONS</a></li>
+    <li><a href="#">EXCLUSIVITÉS</a></li>
+
+    <!-- DROPDOWN 2 : MARQUES -->
+    <li class="dropdown"
+        (mouseenter)="openDropdown('marques')"
+        (mouseleave)="closeDropdown('marques')"
+        (click)="toggleDropdown('marques')">
+      <a href="#" class="dropbtn">MARQUES</a>
+      <ul class="dropdown-content" [class.show]="dropdownVisible['marques']">
+        <li><a href="#">ADOPT</a></li>
+        <li><a href="#">AIRVAL</a></li>
+        <li><a href="#">APRIL PARIS</a></li>
+        <!--li><a href="#">ARCANCIL</a></li>
+        <li><a href="#">ARMANI PRIVÉ</a></li>
+        <li><a href="#">AZZARO</a></li>
+        <li><a href="#">BARBIE</a></li>
+        <li><a href="#">BOURJOIS</a></li>
+        <li><a href="#">CACHAREL</a></li>
+        <li><a href="#">CALVIN KLEIN</a></li>
+        <li><a href="#">CAROLINA</a></li>
+        <li><a href="#">CLARINS</a></li>
+        <li><a href="#">DEBORAH</a></li>
+        <li><a href="#">DIOR</a></li>
+        <li><a href="#">DOLCE & GABBANA</a></li>
+        <li><a href="#">VELVET COLLECTION</a></li>
+        <li><a href="#">ELIE SAAB</a></li>
+        <li><a href="#">GIORGIO ARMANI</a></li>
+        <li><a href="#">KOTO PARFUMS</a></li>
+        <li><a href="#">VIKTOR & ROLF</a></li>
+        <li><a href="#">VALENTINO</a></li>
+        <li><a href="#">PRADA</a></li>
+        <li><a href="#">MAYBELLINE</a></li>
+        <li><a href="#">BOSS</a></li>
+        <li><a href="#">HERMÈS</a></li>
+        <li><a href="#">WOMEN'SECRET</a></li-->
+        <li><a href="#">YVES SAINT LAURENT</a></li>
+      </ul>
+    </li>
+
+    <!-- DROPDOWN 3 : IDÉES CADEAUX -->
+    <li class="dropdown"
+        (mouseenter)="openDropdown('cadeaux')"
+        (mouseleave)="closeDropdown('cadeaux')"
+        (click)="toggleDropdown('cadeaux')">
+      <a href="#" class="dropbtn">IDÉES CADEAUX</a>
+      <ul class="dropdown-content" [class.show]="dropdownVisible['cadeaux']">
+        <li><a href="#">PARFUMS</a></li>
+        <li><a href="#">SOINS</a></li>
+        <li><a href="#">MAQUILLAGE</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>

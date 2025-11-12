@@ -1,0 +1,46 @@
+<!--div class="container-all">
+
+    <div class="container-login">
+
+        <div class="title">LOGIN</div>
+
+        <input type="text" placeholder="email">
+        
+        <input type="password" placeholder="password">
+
+        <button class="btn-login">login</button>
+
+        <div class="cont-link">You don’t have an account ?</div>
+    </div>
+
+</div-->
+
+
+
+
+
+<div class="container-all">
+  <div class="container-login">
+    <div class="title">LOGIN</div>
+
+    <div class="container-login-form" [formGroup]="loginForm" (ngSubmit)="onLogin()">
+      <input type="text" placeholder="email" formControlName="email">
+      <input type="password" placeholder="password" formControlName="password">
+
+      <button type="submit" class="btn-login">Login</button>
+    </div>
+
+    @if (errorMessage) {
+      <div class="error">{{ errorMessage }}</div>
+    }
+
+    @if (successMessage) {
+      <div class="success">{{ successMessage }}</div>
+    }
+
+    <div class="cont-link">
+      You don’t have an account ?
+      <a routerLink="/register">Register</a>
+    </div>
+  </div>
+</div>

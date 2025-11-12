@@ -1,0 +1,17 @@
+<div class="page-wrapper">
+
+
+    @if (showHeaderFooter()) {
+  <app-navbar></app-navbar>
+}
+
+    <div class="main" >
+        <router-outlet></router-outlet>
+    </div>
+
+    
+    @if (showHeaderFooter()) {
+    <app-footer class="footer" ></app-footer>
+   }
+
+</div>
